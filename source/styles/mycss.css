@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa&display=swap');
+
+
+body {
+   font-family: Comfortaa, serif;
+   background: linear-gradient(90deg, rgb(2, 2, 165) 30%, rgb(31, 31, 31) 80%);
+}
+
+p {
+   color: aquamarine;
+}
+
+.nav-link {
+   color: aquamarine;
+}
+
+.navbar-nav .nav-link.active {
+   color: rgb(150, 150, 150);
+}
+
+.navbar-brand img {
+   width: 45px;
+} 
+
+.navbar-toggler {
+   background-color: rgb(230, 228, 228);
+}
+
+
+.sidebar {
+   color: aquamarine;
+    background: linear-gradient(270deg, rgb(2, 2, 165) 30%, rgb(31, 31, 31) 80%);
+}
+
+.card {
+   background: linear-gradient(270deg, rgb(2, 2, 165) 30%, rgb(31, 31, 31) 80%);
+   color: aquamarine;
+}
+
+.card a {
+   text-decoration: none;
+   color: aquamarine;
+}
+
+.slide-text,
+.footer-text {
+   color: aquamarine;
+   margin: auto auto;
+}
+.footer-text{
+   font-size: small;
+}
+
+footer,
+.btn-outline-primary {
+   background: linear-gradient(270deg, rgb(2, 2, 165) 30%, rgb(31, 31, 31) 80%);
+}
+.media-links {
+display: flex;
+justify-content: center;
+align-content: center;
+}
+
+.call-anim {
+  animation: call 2s ease 0s 1 normal forwards;
+}
+
+@keyframes call {
+  0%, 100% { transform: translateX(0); }
+  10%, 50%, 90% { transform: translateX(-8px); }
+  30%, 70% { transform: translateX(8px); }
+}
+
+@media (max-width: 755px) {
+   .carousel-indicators {
+      display: none;
+   }
+}
